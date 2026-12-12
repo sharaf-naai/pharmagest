@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="Logo PharmaGest" width="96">
+<img src="code/assets/logo.png" alt="Logo PharmaGest" width="96">
 
 # PharmaGest
 
@@ -15,9 +15,9 @@ Mini-projet universitaire · Java Swing · JDBC · MySQL · Méthode MERISE
 ![MERISE](https://img.shields.io/badge/Conception-MERISE-0E9F6E)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0E9F6E?logo=windows&logoColor=white)
 
-[**⬇ Télécharger pour Windows**](https://github.com/sharaf-naai/pharmagest/releases/latest) · [Dossier MERISE (PDF)](docs/Dossier-MERISE-PharmaGest.pdf) · [Installation](#5-installation-version-windows)
+[**⬇ Télécharger pour Windows**](https://github.com/sharaf-naai/pharmagest/releases/latest) · [Dossier MERISE (PDF)](diagrammes/Dossier-MERISE-PharmaGest.pdf) · [Installation](#5-installation-version-windows)
 
-<img src="docs/screenshots/03-tableau-de-bord.jpg" alt="Tableau de bord de PharmaGest" width="900">
+<img src="rapport/captures/03-tableau-de-bord.jpg" alt="Tableau de bord de PharmaGest" width="900">
 
 </div>
 
@@ -54,9 +54,9 @@ Le projet a été réalisé en deux parties, comme demandé par le sujet :
 
 | Livrable | Où le trouver |
 | --- | --- |
-| Dossier d'analyse et de conception MERISE | [`docs/Dossier-MERISE-PharmaGest.pdf`](docs/Dossier-MERISE-PharmaGest.pdf) (21 pages) |
-| Script SQL de création de la base | [`sql/pharmacie.sql`](sql/pharmacie.sql) |
-| Code source complet | [`src/`](src/) |
+| Dossier d'analyse et de conception MERISE | [`diagrammes/Dossier-MERISE-PharmaGest.pdf`](diagrammes/Dossier-MERISE-PharmaGest.pdf) (21 pages) |
+| Script SQL de création de la base | [`code/sql/pharmacie.sql`](code/sql/pharmacie.sql) |
+| Code source complet | [`code/src/`](code/src/) |
 | Application fonctionnelle | [Release Windows](https://github.com/sharaf-naai/pharmagest/releases/latest) (`PharmaGest.exe`) |
 | Rapport et démonstration | Ce document + les captures ci-dessous |
 
@@ -112,8 +112,8 @@ Le dossier MERISE en définit 28 (RG01 à RG28). Elles sont contrôlées dans le
 
 <table>
 <tr>
-<td width="65%"><img src="docs/screenshots/01-connexion.jpg" alt="Écran de connexion"></td>
-<td width="35%"><img src="docs/screenshots/02-connexion-refusee.jpg" alt="Connexion refusée pour un compte désactivé"><br><sub><b>RG04</b> : le compte <code>ancien</code> est désactivé, la connexion est refusée avec un message clair.</sub></td>
+<td width="65%"><img src="rapport/captures/01-connexion.jpg" alt="Écran de connexion"></td>
+<td width="35%"><img src="rapport/captures/02-connexion-refusee.jpg" alt="Connexion refusée pour un compte désactivé"><br><sub><b>RG04</b> : le compte <code>ancien</code> est désactivé, la connexion est refusée avec un message clair.</sub></td>
 </tr>
 </table>
 
@@ -123,8 +123,8 @@ Les indicateurs sont recalculés à chaque ouverture de la page. À gauche, l'é
 
 <table>
 <tr>
-<td><img src="docs/screenshots/03-tableau-de-bord.jpg" alt="Tableau de bord, état initial"></td>
-<td><img src="docs/screenshots/18-tableau-de-bord-apres.jpg" alt="Tableau de bord après une vente et une livraison"></td>
+<td><img src="rapport/captures/03-tableau-de-bord.jpg" alt="Tableau de bord, état initial"></td>
+<td><img src="rapport/captures/18-tableau-de-bord-apres.jpg" alt="Tableau de bord après une vente et une livraison"></td>
 </tr>
 </table>
 
@@ -132,44 +132,44 @@ Les indicateurs sont recalculés à chaque ouverture de la page. À gauche, l'é
 
 **1. Créer une vente.** On choisit le client (ou « client de passage »), puis chaque médicament avec sa quantité. Le total se met à jour à chaque ligne.
 
-<img src="docs/screenshots/06-vente-panier.jpg" alt="Nouvelle vente avec trois lignes, total 80 DH">
+<img src="rapport/captures/06-vente-panier.jpg" alt="Nouvelle vente avec trois lignes, total 80 DH">
 
 La liste des médicaments affiche le prix et le stock disponible :
 
-<img src="docs/screenshots/07-vente-liste-medicaments.jpg" alt="Liste déroulante des médicaments avec prix et stock">
+<img src="rapport/captures/07-vente-liste-medicaments.jpg" alt="Liste déroulante des médicaments avec prix et stock">
 
 **2. Contrôles et validation.**
 
 <table>
 <tr>
-<td><img src="docs/screenshots/08-rg17-stock-insuffisant.jpg" alt="Stock insuffisant"><br><sub><b>RG17</b> : 10 sirops demandés, 4 en stock → refusé.</sub></td>
-<td><img src="docs/screenshots/09-vente-enregistree.jpg" alt="Vente enregistrée"><br><sub>Après confirmation, la vente est enregistrée et le stock diminue.</sub></td>
+<td><img src="rapport/captures/08-rg17-stock-insuffisant.jpg" alt="Stock insuffisant"><br><sub><b>RG17</b> : 10 sirops demandés, 4 en stock → refusé.</sub></td>
+<td><img src="rapport/captures/09-vente-enregistree.jpg" alt="Vente enregistrée"><br><sub>Après confirmation, la vente est enregistrée et le stock diminue.</sub></td>
 </tr>
 </table>
 
 **3. Historique.** Toutes les ventes, la plus récente en premier ; un clic affiche le détail.
 
-<img src="docs/screenshots/10-ventes-historique.jpg" alt="Historique des ventes avec le détail de la vente n° 5">
+<img src="rapport/captures/10-ventes-historique.jpg" alt="Historique des ventes avec le détail de la vente n° 5">
 
 ### Médicaments
 
 Recherche par nom ou par numéro, fiche à droite. Le stock est en lecture seule : il ne change que par les ventes et les approvisionnements.
 
-<img src="docs/screenshots/04-medicaments.jpg" alt="Gestion des médicaments">
+<img src="rapport/captures/04-medicaments.jpg" alt="Gestion des médicaments">
 
-<img src="docs/screenshots/05-rg09-suppression-refusee.jpg" alt="Suppression refusée" width="620"><br>
+<img src="rapport/captures/05-rg09-suppression-refusee.jpg" alt="Suppression refusée" width="620"><br>
 <sub><b>RG09</b> : l'Amoxicilline figure déjà dans une vente, la base refuse sa suppression.</sub>
 
 ### Stocks
 
 <table>
 <tr>
-<td><img src="docs/screenshots/11-stocks-etat.jpg" alt="État du stock"><br><sub><b>État du stock</b> : badge rouge sous le seuil minimal (RG24). Le stock reflète la vente de 80 DH (Paracétamol 94 → 92).</sub></td>
-<td><img src="docs/screenshots/12-approvisionnement.jpg" alt="Saisie d'un approvisionnement"><br><sub><b>Approvisionnement</b> : fournisseur, bon de livraison, et pour chaque médicament : quantité, prix d'achat, ★ lot et ★ date de péremption.</sub></td>
+<td><img src="rapport/captures/11-stocks-etat.jpg" alt="État du stock"><br><sub><b>État du stock</b> : badge rouge sous le seuil minimal (RG24). Le stock reflète la vente de 80 DH (Paracétamol 94 → 92).</sub></td>
+<td><img src="rapport/captures/12-approvisionnement.jpg" alt="Saisie d'un approvisionnement"><br><sub><b>Approvisionnement</b> : fournisseur, bon de livraison, et pour chaque médicament : quantité, prix d'achat, ★ lot et ★ date de péremption.</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/13-historique-livraisons.jpg" alt="Historique des livraisons"><br><sub><b>Historique des livraisons</b> avec le détail des lots reçus.</sub></td>
-<td><img src="docs/screenshots/14-peremptions.jpg" alt="Lots proches de la péremption"><br><sub>★ <b>Péremptions</b> : lots qui expirent dans 30 jours ou moins (RG26).</sub></td>
+<td><img src="rapport/captures/13-historique-livraisons.jpg" alt="Historique des livraisons"><br><sub><b>Historique des livraisons</b> avec le détail des lots reçus.</sub></td>
+<td><img src="rapport/captures/14-peremptions.jpg" alt="Lots proches de la péremption"><br><sub>★ <b>Péremptions</b> : lots qui expirent dans 30 jours ou moins (RG26).</sub></td>
 </tr>
 </table>
 
@@ -177,31 +177,31 @@ Recherche par nom ou par numéro, fiche à droite. Le stock est en lecture seule
 
 <table>
 <tr>
-<td><img src="docs/screenshots/15-clients.jpg" alt="Gestion des clients"><br><sub><b>Clients</b></sub></td>
-<td><img src="docs/screenshots/16-fournisseurs.jpg" alt="Gestion des fournisseurs"><br><sub><b>Fournisseurs</b></sub></td>
+<td><img src="rapport/captures/15-clients.jpg" alt="Gestion des clients"><br><sub><b>Clients</b></sub></td>
+<td><img src="rapport/captures/16-fournisseurs.jpg" alt="Gestion des fournisseurs"><br><sub><b>Fournisseurs</b></sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/17-utilisateurs.jpg" alt="Gestion des utilisateurs"><br><sub>★ <b>Utilisateurs</b> : rôles et comptes actifs ou désactivés.</sub></td>
-<td><img src="docs/screenshots/19-pharmacien-lecture-seule.jpg" alt="Vue du pharmacien"><br><sub><b>Vue du pharmacien</b> : 4 pages seulement, médicaments en lecture seule (RG03).</sub></td>
+<td><img src="rapport/captures/17-utilisateurs.jpg" alt="Gestion des utilisateurs"><br><sub>★ <b>Utilisateurs</b> : rôles et comptes actifs ou désactivés.</sub></td>
+<td><img src="rapport/captures/19-pharmacien-lecture-seule.jpg" alt="Vue du pharmacien"><br><sub><b>Vue du pharmacien</b> : 4 pages seulement, médicaments en lecture seule (RG03).</sub></td>
 </tr>
 </table>
 
 ### Le code
 
-<img src="docs/screenshots/20-vscode-ventedao.jpg" alt="Code de VenteDAO dans VS Code">
+<img src="rapport/captures/20-vscode-ventedao.jpg" alt="Code de VenteDAO dans VS Code">
 <sub><code>VenteDAO.enregistrer</code> : contrôles des règles de gestion avant toute requête, puis début de la transaction (RG20).</sub>
 
 ---
 
 ## 4. Conception MERISE
 
-Le dossier complet est dans [`docs/Dossier-MERISE-PharmaGest.pdf`](docs/Dossier-MERISE-PharmaGest.pdf) : analyse des besoins (acteurs, fonctionnalités, 28 règles de gestion), dictionnaire des données (40 propriétés), MCD, MCT (9 opérations), MLD et MOT.
+Le dossier complet est dans [`diagrammes/Dossier-MERISE-PharmaGest.pdf`](diagrammes/Dossier-MERISE-PharmaGest.pdf) : analyse des besoins (acteurs, fonctionnalités, 28 règles de gestion), dictionnaire des données (40 propriétés), MCD, MCT (9 opérations), MLD et MOT.
 
 ### Modèle Conceptuel des Données (MCD)
 
 7 entités et 7 associations. Le médicament est au centre : il sort du stock par **CONTENIR** (ventes) et y entre par **COMPORTER** (approvisionnements).
 
-<img src="docs/merise/mcd.png" alt="MCD" width="720">
+<img src="diagrammes/mcd.png" alt="MCD" width="720">
 
 ### Modèle Logique des Données (MLD)
 
@@ -219,18 +219,20 @@ Clé primaire en **gras**, clé étrangère précédée de `#`.
 
 ### Modèle Conceptuel des Traitements (MCT) : la vente
 
-<img src="docs/merise/mct-ventes.png" alt="MCT des ventes" width="720">
+<img src="diagrammes/mct-ventes.png" alt="MCT des ventes" width="720">
 
 <details>
-<summary>Voir les autres MCT (authentification, tableau de bord)</summary>
+<summary>Voir les autres MCT (authentification, référentiels, approvisionnements, tableau de bord)</summary>
 <br>
-<img src="docs/merise/mct-authentification.png" alt="MCT de l'authentification" width="720">
-<img src="docs/merise/mct-tableau-de-bord.png" alt="MCT du tableau de bord" width="720">
+<img src="diagrammes/mct-authentification.png" alt="MCT de l'authentification" width="720">
+<img src="diagrammes/mct-referentiels.png" alt="MCT des référentiels (médicaments, fournisseurs, clients)" width="720">
+<img src="diagrammes/mct-approvisionnements.png" alt="MCT des approvisionnements" width="720">
+<img src="diagrammes/mct-tableau-de-bord.png" alt="MCT du tableau de bord" width="720">
 </details>
 
 ### Modèle Organisationnel des Traitements (MOT) : la vente au comptoir
 
-<img src="docs/merise/mot-vente.png" alt="MOT de la vente au comptoir" width="720">
+<img src="diagrammes/mot-vente.png" alt="MOT de la vente au comptoir" width="720">
 
 ---
 
@@ -297,7 +299,7 @@ Prérequis : **JDK 17 ou plus récent** (testé avec JDK 27) et MySQL 8.
 
 ```powershell
 git clone https://github.com/sharaf-naai/pharmagest.git
-cd pharmagest
+cd pharmagest/code
 
 # Base de données + configuration
 mysql -u root -p --default-character-set=utf8mb4 -e "source sql/pharmacie.sql"
@@ -307,14 +309,34 @@ Copy-Item db.properties.example db.properties   # puis mettre votre mot de passe
 javac -encoding UTF-8 -d bin -cp "lib/*" (Get-ChildItem -Recurse src -Filter *.java).FullName
 java -cp "bin;lib/*" pharmacie.Main
 
-# Tests automatiques (42 vérifications sur la vraie base, qui nettoient leurs données)
-java -cp "bin;lib/*" pharmacie.test.TestPhase2
+# Tests automatiques (43 vérifications sur la vraie base, qui nettoient leurs données)
+java -cp "bin;lib/*" pharmacie.test.TestApplication
 
 # Produire PharmaGest.exe et le zip à publier
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-Le projet s'ouvre aussi directement dans **VS Code** (Extension Pack for Java) : le pilote MySQL dans `lib/` est détecté automatiquement.
+**Sous macOS ou Linux** (Terminal) : mêmes étapes, mais le séparateur du classpath est `:` au lieu de `;`.
+
+```bash
+git clone https://github.com/sharaf-naai/pharmagest.git
+cd pharmagest/code
+
+# Base de données + configuration
+mysql -u root -p --default-character-set=utf8mb4 -e "source sql/pharmacie.sql"
+cp db.properties.example db.properties   # puis mettre votre mot de passe dedans
+
+# Compiler et lancer
+javac -encoding UTF-8 -d bin -cp "lib/*" $(find src -name "*.java")
+java -cp "bin:lib/*" pharmacie.Main
+
+# Tests automatiques
+java -cp "bin:lib/*" pharmacie.test.TestApplication
+```
+
+`build.ps1` et `PharmaGest.exe` ne concernent que Windows.
+
+Le projet s'ouvre aussi dans **VS Code** (Extension Pack for Java) : ouvrir le dossier `code`, le pilote MySQL dans `lib/` est détecté automatiquement.
 
 ---
 
@@ -357,22 +379,25 @@ flowchart LR
 
 ```
 pharmagest/
-├── src/pharmacie/
-│   ├── Main.java            point d'entrée
-│   ├── config/              connexion JDBC
-│   ├── dao/                 accès aux données (8 DAO)
-│   ├── model/               classes métier
-│   ├── ui/                  fenêtres, menu, bandeau
-│   │   ├── panels/          une page par module
-│   │   └── theme/           charte graphique et composants
-│   ├── util/                session, hachage, exceptions
-│   └── test/                TestPhase2 (tests sur la base)
-├── sql/pharmacie.sql        création de la base + données de démonstration
-├── lib/                     pilote MySQL Connector/J
-├── docs/                    dossier MERISE (PDF), captures, diagrammes
-├── assets/                  icône de l'application
-├── build.ps1                construction de PharmaGest.exe
-└── db.properties.example    modèle de configuration
+├── code/                        application complète
+│   ├── src/pharmacie/
+│   │   ├── Main.java            point d'entrée
+│   │   ├── config/              connexion JDBC
+│   │   ├── dao/                 accès aux données (8 DAO)
+│   │   ├── model/               classes métier
+│   │   ├── ui/                  fenêtres, menu, bandeau
+│   │   │   ├── panels/          une page par module
+│   │   │   └── theme/           charte graphique et composants
+│   │   ├── util/                session, hachage, exceptions
+│   │   └── test/                TestApplication (tests sur la base)
+│   ├── sql/pharmacie.sql        création de la base + données de démonstration
+│   ├── lib/                     pilote MySQL Connector/J
+│   ├── assets/                  icône de l'application
+│   ├── build.ps1                construction de PharmaGest.exe
+│   └── db.properties.example    modèle de configuration
+├── diagrammes/                  dossier MERISE (PDF), MCD, MCT, MOT
+├── rapport/                     rapport du projet, captures d'écran
+└── README.md
 ```
 
 ---
