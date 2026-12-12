@@ -64,18 +64,16 @@ Le projet a été réalisé en deux parties, comme demandé par le sujet :
 
 ## 2. Fonctionnalités
 
-Les éléments marqués ★ sont des **ajouts** au cahier des charges.
-
 | Module | Ce que l'application permet de faire |
 | --- | --- |
-| **Authentification** | Connexion par login et mot de passe, déconnexion · ★ mots de passe hachés (SHA-256) · ★ deux rôles (Administrateur, Pharmacien) · ★ comptes désactivables |
-| **Médicaments** | Ajouter, modifier, supprimer · rechercher par nom ou par numéro · afficher la liste, le prix et la quantité disponible · ★ classement par catégorie |
+| **Authentification** | Connexion par login et mot de passe, déconnexion · mots de passe hachés (SHA-256) · deux rôles (Administrateur, Pharmacien) · comptes désactivables |
+| **Médicaments** | Ajouter, modifier, supprimer · rechercher par nom ou par numéro · afficher la liste, le prix et la quantité disponible · classement par catégorie |
 | **Fournisseurs** | Ajouter, modifier, supprimer, rechercher, afficher la liste |
 | **Clients** | Ajouter, modifier, supprimer, rechercher, afficher la liste |
-| **Ventes** | Créer une vente, choisir un ou plusieurs médicaments, saisir les quantités · **total calculé automatiquement** · enregistrer, consulter l'historique et le détail d'une vente · ★ client « de passage » |
-| **Stocks** | Consulter les quantités · enregistrer un approvisionnement auprès d'un fournisseur · **stock augmenté à la réception, diminué après une vente** · signalement des médicaments sous le seuil minimal · ★ n° de lot et date de péremption · ★ alerte des lots qui expirent dans 30 jours |
-| **Tableau de bord** | Nombre de médicaments, de clients, de fournisseurs, de ventes · chiffre d'affaires · liste des médicaments en stock faible · ★ lots proches de la péremption |
-| ★ **Utilisateurs** | Créer un compte, changer son rôle, l'activer ou le désactiver, réinitialiser son mot de passe |
+| **Ventes** | Créer une vente, choisir un ou plusieurs médicaments, saisir les quantités · **total calculé automatiquement** · enregistrer, consulter l'historique et le détail d'une vente · client « de passage » |
+| **Stocks** | Consulter les quantités · enregistrer un approvisionnement auprès d'un fournisseur · **stock augmenté à la réception, diminué après une vente** · signalement des médicaments sous le seuil minimal · n° de lot et date de péremption · alerte des lots qui expirent dans 30 jours |
+| **Tableau de bord** | Nombre de médicaments, de clients, de fournisseurs, de ventes · chiffre d'affaires · liste des médicaments en stock faible · lots proches de la péremption |
+| **Utilisateurs** | Créer un compte, changer son rôle, l'activer ou le désactiver, réinitialiser son mot de passe |
 
 ### Les deux rôles
 
@@ -165,11 +163,11 @@ Recherche par nom ou par numéro, fiche à droite. Le stock est en lecture seule
 <table>
 <tr>
 <td><img src="rapport/captures/11-stocks-etat.jpg" alt="État du stock"><br><sub><b>État du stock</b> : badge rouge sous le seuil minimal (RG24). Le stock reflète la vente de 80 DH (Paracétamol 94 → 92).</sub></td>
-<td><img src="rapport/captures/12-approvisionnement.jpg" alt="Saisie d'un approvisionnement"><br><sub><b>Approvisionnement</b> : fournisseur, bon de livraison, et pour chaque médicament : quantité, prix d'achat, ★ lot et ★ date de péremption.</sub></td>
+<td><img src="rapport/captures/12-approvisionnement.jpg" alt="Saisie d'un approvisionnement"><br><sub><b>Approvisionnement</b> : fournisseur, bon de livraison, et pour chaque médicament : quantité, prix d'achat, lot et date de péremption.</sub></td>
 </tr>
 <tr>
 <td><img src="rapport/captures/13-historique-livraisons.jpg" alt="Historique des livraisons"><br><sub><b>Historique des livraisons</b> avec le détail des lots reçus.</sub></td>
-<td><img src="rapport/captures/14-peremptions.jpg" alt="Lots proches de la péremption"><br><sub>★ <b>Péremptions</b> : lots qui expirent dans 30 jours ou moins (RG26).</sub></td>
+<td><img src="rapport/captures/14-peremptions.jpg" alt="Lots proches de la péremption"><br><sub><b>Péremptions</b> : lots qui expirent dans 30 jours ou moins (RG26).</sub></td>
 </tr>
 </table>
 
@@ -181,7 +179,7 @@ Recherche par nom ou par numéro, fiche à droite. Le stock est en lecture seule
 <td><img src="rapport/captures/16-fournisseurs.jpg" alt="Gestion des fournisseurs"><br><sub><b>Fournisseurs</b></sub></td>
 </tr>
 <tr>
-<td><img src="rapport/captures/17-utilisateurs.jpg" alt="Gestion des utilisateurs"><br><sub>★ <b>Utilisateurs</b> : rôles et comptes actifs ou désactivés.</sub></td>
+<td><img src="rapport/captures/17-utilisateurs.jpg" alt="Gestion des utilisateurs"><br><sub><b>Utilisateurs</b> : rôles et comptes actifs ou désactivés.</sub></td>
 <td><img src="rapport/captures/19-pharmacien-lecture-seule.jpg" alt="Vue du pharmacien"><br><sub><b>Vue du pharmacien</b> : 4 pages seulement, médicaments en lecture seule (RG03).</sub></td>
 </tr>
 </table>
